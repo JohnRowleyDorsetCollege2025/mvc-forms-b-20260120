@@ -1,0 +1,22 @@
+﻿@model ContactFormModel
+<h2>Contact Form</h2>
+
+<form asp-action="Submit" method="post">
+    @Html.AntiForgeryToken()
+    <div>
+        <label asp-for="Name"></label><br />
+        <input asp-for="Name" />  
+    </div>
+
+    <div>
+        <label asp-for="Email"></label><br />
+        <input asp-for="Email" />
+    </div>
+
+    <div>
+        <label asp-for="Message"></label><br />
+        <textarea asp-for="Message"></textarea> 
+    </div>
+    <br />
+    <button type="submit">Send</button>
+</form>
